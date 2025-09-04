@@ -1,0 +1,128 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f8ff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background:#005577;
+  color:#e0f7fa;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+}
+
+/* top */
+.topimg{
+  position: relative;
+  height: 300px;
+  overflow: hidden;
+}
+
+.topimg img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.topimg.overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+/* About */
+.about, .villages {
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.about h2, .villages h2, .gallery h2 {
+  color: #005577;
+  margin-bottom: 15px;
+}
+
+/* Gallery */
+.gallery {
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.gallery .images {
+  display: flex;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Villages */
+.villages ul {
+  list-style: none;
+  margin: 20px 0;
+}
+
+.villages li {
+  background: skyblue;
+  margin: 8px auto;
+  padding: 10px;
+  border-radius: 8px;
+  max-width: 500px;
+  color:black ;
+}
+.villages p{
+    color: black;
+    font-size: 400;
+}
+
+/* Footer */
+footer {
+  background: #003344;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  font-size: 1rem;
+  font-weight: bold;
+
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2rem;
+  }
+  .hero h2 {
+    font-size: 1.5rem;
+  }
+}
